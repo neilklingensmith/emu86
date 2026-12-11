@@ -1,0 +1,9 @@
+build/
+build-*/
+*.bin
+!data/*.bin
+*.lst
+*.map
+*.img
+*.com
+__pycache__/

@@ -1,0 +1,5 @@
+<RCC>
+  <qresource prefix="/">
+    <file alias="font8x16.bin">../../data/font8x16.bin</file>
+  </qresource>
+</RCC>

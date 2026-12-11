@@ -1,3 +1,5 @@
+; SPDX-License-Identifier: MIT
+; Copyright (c) 2026 Neil Klingensmith
 ; timer_irq.asm - installing an interrupt handler for the timer (IRQ 0) (.COM)
 ;
 ; The 8253 timer interrupts 18.2 times per second.  The 8259 PIC delivers

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Neil Klingensmith
 // emu86 - 8086/80186 disassembler producing NASM syntax (ndisasm style).
 #include "disasm.h"
 

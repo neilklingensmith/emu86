@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Neil Klingensmith
 // emu86 - drives NASM and loads programs (with source maps) into a Machine.
 #pragma once
 

@@ -1,3 +1,5 @@
+; SPDX-License-Identifier: MIT
+; Copyright (c) 2026 Neil Klingensmith
 ; exercises assorted INT 21h functions
         org 100h
         mov ah, 30h

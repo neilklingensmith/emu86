@@ -1,3 +1,5 @@
+; SPDX-License-Identifier: MIT
+; Copyright (c) 2026 Neil Klingensmith
 ; graphics.asm - VGA mode 13h: 320x200 pixels, 256 colours (.COM)
 ;
 ; In mode 13h video memory is a linear array of bytes at A000:0000;

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Neil Klingensmith
 // emu86 - debugging session.
 #include "session.h"
 

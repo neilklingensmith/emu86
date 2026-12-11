@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Neil Klingensmith
 """Embed the BIOS ROM (and its source/listing/map for source-level debugging)
 into a C++ file.  Usage: bin2c.py out.cpp bios.bin bios.asm bios.lst bios.map"""
 import sys

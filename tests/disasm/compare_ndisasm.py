@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Neil Klingensmith
 """Cross-check the emu86 disassembler against ndisasm on random code.
 Usage: compare_ndisasm.py <disasm_tool> [count]"""
 import random, subprocess, sys, tempfile, os

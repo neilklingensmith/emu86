@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Neil Klingensmith
 """End-to-end tests: run the example programs headless and check the screen."""
 import subprocess, sys, os
 

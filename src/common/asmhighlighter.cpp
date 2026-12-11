@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Neil Klingensmith
 // emu86 - NASM syntax highlighter.
 #include "asmhighlighter.h"
 

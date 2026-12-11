@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Neil Klingensmith
 """Differential CPU test: emu86 vs. QEMU.
 
 Generates a bootable disk image containing a few hundred randomized

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Neil Klingensmith
 // emu86 - the emulated PC: memory, I/O bus, devices and timing.
 #pragma once
 

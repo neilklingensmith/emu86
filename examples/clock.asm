@@ -1,3 +1,5 @@
+; SPDX-License-Identifier: MIT
+; Copyright (c) 2026 Neil Klingensmith
 ; clock.asm - reading the real-time clock (.COM)
 ; INT 1Ah/02h returns the time in BCD: CH = hours, CL = minutes, DH = seconds.
 

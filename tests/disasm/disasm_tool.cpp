@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Neil Klingensmith
 // Reads lines of hex bytes from stdin, prints "<len> <text>" for the first
 // instruction of each line (used to cross-check against ndisasm).
 #include <cstdio>

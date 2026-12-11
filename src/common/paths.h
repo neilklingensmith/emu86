@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Neil Klingensmith
 // emu86 - locating installed resources and helper programs.
 #pragma once
 #include <QString>

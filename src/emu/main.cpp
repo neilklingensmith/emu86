@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Neil Klingensmith
 // emu86 - 8086/80186 PC emulator and debugger.
 //
 //   emu86 [program.asm | program.com | disk.img]

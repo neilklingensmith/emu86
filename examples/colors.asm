@@ -1,3 +1,5 @@
+; SPDX-License-Identifier: MIT
+; Copyright (c) 2026 Neil Klingensmith
 ; colors.asm - writing directly to text-mode video memory at B800:0000 (.COM)
 ;
 ; Each character cell is two bytes: the character and its attribute

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Neil Klingensmith
 // emu86 IDE - editor and build front end for the emu86 emulator.
 #include <cstdio>
 

@@ -1,3 +1,5 @@
+; SPDX-License-Identifier: MIT
+; Copyright (c) 2026 Neil Klingensmith
 ; bootsector.asm - a minimal boot sector.
 ; The BIOS loads this sector to 0000:7C00 and jumps to it with DL = boot drive.
 

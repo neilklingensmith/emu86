@@ -85,4 +85,18 @@ Serial (COM1) and port E9h output always go to stdout. Exit status: the program'
 * No floppy drive; only one hard disk. Disk writes are kept in memory, not saved to the image.
 * *Step back* restores registers and memory but not device state (timer, PIC, screen registers…).
 * No 32-bit / protected mode yet (planned: 80386).
-* Fonts come from the Linux console fonts (`kbd` package), regenerated with `tools/mkfont.py`.
+
+## License
+
+emu86 is released under the [MIT License](LICENSE). Copyright (c) 2026 Neil Klingensmith.
+You may use, copy, modify and redistribute it, including in other courses and projects,
+as long as the copyright and license notice are kept.
+
+The screen and BIOS fonts (`data/font8x16.bin`, `data/font8x8.bin`) are generated from
+[unscii](http://viznut.fi/unscii/) by Viznut (`unscii-16` and `unscii-8`), which is in the
+public domain. To regenerate them:
+
+```sh
+python3 tools/mkfont.py unscii-16.hex 16 data/font8x16.bin
+python3 tools/mkfont.py unscii-8.hex 8 data/font8x8.bin
+```

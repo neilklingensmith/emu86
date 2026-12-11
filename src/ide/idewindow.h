@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Neil Klingensmith
 // emu86 IDE - edit, assemble (NASM) and run 8086 programs in the emulator.
 #pragma once
 

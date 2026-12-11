@@ -1,3 +1,5 @@
+; SPDX-License-Identifier: MIT
+; Copyright (c) 2026 Neil Klingensmith
 ; twostage.asm - a two-stage boot loader in one disk image.
 ;
 ; Stage 1 (the boot sector, LBA 0) uses the BIOS extended read function

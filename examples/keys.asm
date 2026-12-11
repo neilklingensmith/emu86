@@ -1,3 +1,5 @@
+; SPDX-License-Identifier: MIT
+; Copyright (c) 2026 Neil Klingensmith
 ; keys.asm - shows the scan code and ASCII code of each key (.COM)
 ; Uses the BIOS keyboard service INT 16h.  Press Esc to quit.
 

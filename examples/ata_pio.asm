@@ -1,3 +1,5 @@
+; SPDX-License-Identifier: MIT
+; Copyright (c) 2026 Neil Klingensmith
 ; ata_pio.asm - reading a disk sector without the BIOS (boot sector).
 ;
 ; Talks directly to the primary ATA controller using port I/O:

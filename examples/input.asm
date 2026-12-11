@@ -1,3 +1,5 @@
+; SPDX-License-Identifier: MIT
+; Copyright (c) 2026 Neil Klingensmith
 ; input.asm - reading a line of text with DOS function 0Ah (.COM)
 
         org 100h

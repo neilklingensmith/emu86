@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Neil Klingensmith
 // emu86-run - headless runner: assembles/loads a program, runs it, and prints
 // the screen, serial output and registers.  Used for scripting and tests.
 #include <cstdio>

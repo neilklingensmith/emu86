@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Neil Klingensmith
 // emu86 - plain text editor with line numbers, breakpoint markers and a
 // current-line indicator.  Used by the IDE (editable) and the debugger (read-only).
 #pragma once

@@ -1,3 +1,5 @@
+; SPDX-License-Identifier: MIT
+; Copyright (c) 2026 Neil Klingensmith
 ; procedures.asm - procedures, the stack, and recursion (.COM)
 ;
 ; Arguments are passed on the stack; each procedure builds a stack frame

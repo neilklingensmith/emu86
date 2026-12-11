@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Neil Klingensmith
 // emu86 - debugger views: registers, memory, disassembly, stack, symbols,
 // devices and the I/O port log.
 #pragma once

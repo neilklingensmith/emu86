@@ -1,3 +1,5 @@
+; SPDX-License-Identifier: MIT
+; Copyright (c) 2026 Neil Klingensmith
 ; hello.asm - the classic first program (.COM)
 ; Prints a message using DOS function 09h, then exits.
 

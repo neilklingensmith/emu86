@@ -1,3 +1,5 @@
+; SPDX-License-Identifier: MIT
+; Copyright (c) 2026 Neil Klingensmith
 ; =============================================================================
 ; emu86 BIOS
 ;
@@ -1174,19 +1176,17 @@ gfx_drawchar:
         jae     .done
         mov     cx, GFX_SEG
         mov     es, cx
-        ; DI = (row*8)*320 + col*8
-        push    ax
-        mov     al, dh
-        xor     ah, ah
-        mov     cx, 2560
-        mul     cx
-        mov     di, ax
-        pop     ax
+        ; DI = (row*8)*320 + col*8   (column first: MUL overwrites DX)
         push    ax
         mov     al, dl
         xor     ah, ah
         mov     cl, 3
         shl     ax, cl
+        mov     di, ax
+        mov     al, dh
+        xor     ah, ah
+        mov     cx, 2560
+        mul     cx
         add     di, ax
         pop     ax
         ; SI = font8x8 + char*8

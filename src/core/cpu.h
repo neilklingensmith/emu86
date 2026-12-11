@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Neil Klingensmith
 // emu86 - Intel 8086 / 80186 CPU core.
 //
 // The core executes one instruction per step() call.  All memory and I/O

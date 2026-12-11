@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Neil Klingensmith
 // emu86 - PC peripheral devices.
 //
 // The devices are deliberately simple models of the real chips.  They are

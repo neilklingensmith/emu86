@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Neil Klingensmith
 // emu86 - the emulated display (VGA text modes and mode 13h) and keyboard.
 #pragma once
 

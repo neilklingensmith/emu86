@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Neil Klingensmith
 // emu86 - the program being debugged: machine, debugger, source maps.
 #pragma once
 

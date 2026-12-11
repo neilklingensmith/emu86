@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Neil Klingensmith
 // emu86 - run control: breakpoints, single stepping, step over/out.
 #pragma once
 

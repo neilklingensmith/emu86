@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Neil Klingensmith
 // emu86 - maps emulated addresses to NASM source lines using the listing
 // (-l) and map ([map all]) files produced by NASM.
 #pragma once
